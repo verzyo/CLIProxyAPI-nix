@@ -19,7 +19,7 @@
       # Edition metadata (updated by GitHub Action per edition)
       editions = {
         cliproxyapi = {
-          version = "8.1.20";
+          version = "8.1.21";
           assetSuffixes = {
             "x86_64-linux" = "linux_amd64";
             "aarch64-linux" = "linux_aarch64";
@@ -27,10 +27,10 @@
             "aarch64-darwin" = "darwin_aarch64";
           };
           hashes = {
-            "x86_64-linux" = "sha256-cosWAdW1hlDWL11kyiQl0ulIPezxgAQVtWSLJW+A2JI=";
-            "aarch64-linux" = "sha256-x9bDYf2CE0AgKcq91nu3YQVItYUVHUO/MnY8Vnpx0TM=";
-            "x86_64-darwin" = "sha256-nQAI//oIFWrebJcS6vOYAO2JG17NhU4RFZBUcPVkexY=";
-            "aarch64-darwin" = "sha256-fSRxJ/RKMODxILReDn7CVRT/e2vEcHgW2MgcmJ9yyLM=";
+            "x86_64-linux" = "sha256-ojKq9X5s1ZHGYifAsYxA5J6rpt1lqaUIYaZRy+w187M=";
+            "aarch64-linux" = "sha256-6wqgAUJMgTZEhNWDWXZOWtB1I8OzPZUlQcMezt6DBOc=";
+            "x86_64-darwin" = "sha256-4EL+a/tSlnxeBQzpA/EhzTWIdyR2A14NjA/5D2wiDps=";
+            "aarch64-darwin" = "sha256-Olt/5T9NGSeUQ517lWrC5zMz1GoMzS9EgvuWTO2MqVg=";
           };
           repo = "router-for-me/CLIProxyAPI";
           archivePrefix = "CLIProxyAPI";
